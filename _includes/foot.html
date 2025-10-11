@@ -1,13 +1,13 @@
 <footer id="footer">
   <section>
-    <form method="POST" action="https://api.slapform.com/{{site.email}}">
+    <form name="contact" method="POST" data-netlify="true" action="/thank-you">
       <div class="field">
         <label for="name">Name</label>
         <input type="text" name="name" id="name" required />
       </div>
       <div class="field">
         <label for="email">Email</label>
-        <input type="email" name="slap_replyto" id="email" required /> <!-- slap_replyto will set the reply-to as the submitter's email! -->
+        <input type="email" name="email" id="email" required />
       </div>
       <div class="field">
         <label for="message">Message</label>
@@ -16,11 +16,14 @@
       <ul class="actions">
         <li><input type="submit" value="Send Message" /></li>
       </ul>
-      <input type="hidden" name="slap_redirect" value="{{site.url}}/thank-you" /> <!-- slap_redirect allows you to set a custom redirect/thank you page -->
+      <!-- Netlify bot field for spam protection -->
+      <div style="display: none;">
+        <label>Don't fill this out if you're human: <input name="bot-field" /></label>
+      </div>
     </form>
   </section>
 </footer>
 <!-- Copyright -->
 <div id="copyright">
-  <ul><li>&copy; HTML5 UP</li><li>Design by <a href="https://html5up.net" rel="nofollow">HTML5 UP</a></li><li>Jekyll Integration by <a href="https://slapform.com">Slapform</a> </li></ul>
+  <ul><li>&copy; HTML5 UP</li><li>Design by <a href="https://html5up.net" rel="nofollow">HTML5 UP</a></li><li>Hosted by <a href="https://netlify.com" rel="nofollow">Netlify</a> </li></ul>
 </div>
