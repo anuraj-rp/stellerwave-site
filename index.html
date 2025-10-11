@@ -1,0 +1,101 @@
+---
+layout: null
+title: Jekyll Theme - Home Page - Massively
+description: Every great website starts with a great homepage. The homepage tells your viewers what your site is all about and gives your viewers a place to come back to.
+sitemap:
+    priority: 1.0
+    lastmod: 2017-11-02
+    changefreq: weekly
+---
+<!DOCTYPE HTML>
+<!--
+	Massively by HTML5 UP
+	html5up.net | @ajlkn
+  Jekyll integration by somiibo.com
+	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
+-->
+<html>
+	<head>
+    {% include head.html %}
+
+
+	</head>
+	<body class="is-loading">
+
+		<!-- Wrapper -->
+			<div id="wrapper" class="fade-in">
+
+				<!-- Intro -->
+					<div id="intro">
+            <h1>{{site.title}}</h1>
+						<h2>Professional Drone Videography</h2>
+						<p>Capturing aerial perspectives and cinematic moments that tell your story from above.<br />
+						Professional drone videography and aerial cinematography for real estate, events, and commercial projects.</p>
+						<ul class="actions">
+							<li><a href="#header" class="button icon solo fa-arrow-down scrolly">Continue</a></li>
+						</ul>
+					</div>
+
+				<!-- Header -->
+					<header id="header">
+						<a href="{{ "/" | absolute_url }}" class="logo">{{site.title}}</a>
+					</header>
+
+				<!-- Nav -->
+					<nav id="nav">
+
+            {% include nav.html %}
+
+					</nav>
+
+				<!-- Main -->
+					<div id="main">
+						<!-- Featured Post -->
+							<article class="post featured">
+								<header class="major">
+									<h2><a href="/about/">Aerial Cinematography That Tells Your Story</a></h2>
+									<p>Professional drone videography services capturing breathtaking aerial footage<br />
+                    for real estate, weddings, events, and commercial productions.<br />
+                    Elevating your visual storytelling to new heights.</p>
+								</header>
+								<a href="/about/" class="image main"><img src="{{ "/images/pic01.jpg" | absolute_url }}" alt="Aerial drone footage sample" /></a>
+                <p>At Stellerwave Studio, we specialize in capturing stunning aerial perspectives that transform ordinary moments into extraordinary visual experiences. Our professional drone videography brings a cinematic quality to every project.</p>
+                <p>Whether you're showcasing a luxury property, documenting your special day, or creating compelling commercial content, our aerial cinematography adds the wow factor that sets your project apart from the competition.</p>
+								<p>
+									From initial concept to final delivery, we work closely with our clients to ensure every shot captures the vision and tells the story exactly as intended. Our state-of-the-art equipment and experienced pilots guarantee professional results every time.
+								 </p>
+
+							</article>
+
+						<!-- Contact Section -->
+							<section class="posts" style="justify-content: center;">
+								<article style="text-align: center;">
+									<header>
+										<h2>Ready to Elevate Your Project?</h2>
+									</header>
+									<p>Contact us today to discuss your aerial videography needs. From initial consultation to final delivery, we're here to bring your vision to life from above.</p>
+									<p><strong>Follow us:</strong></p>
+									<ul class="icons">
+										<li><a href="https://twitter.com/{{site.twitter}}" class="icon fa-twitter" rel="nofollow"><span class="label">Twitter</span></a></li>
+										<li><a href="https://facebook.com/{{site.facebook}}" class="icon fa-facebook" rel="nofollow"><span class="label">Facebook</span></a></li>
+										<li><a href="https://instagram.com/{{site.instagram}}" class="icon fa-instagram" rel="nofollow"><span class="label">Instagram</span></a></li>
+									</ul>
+									<ul class="actions">
+										<li><a href="/about/" class="button">View Our Portfolio</a></li>
+									</ul>
+								</article>
+							</section>
+
+					</div>
+
+				<!-- Footer -->
+        {% include foot.html %}
+
+			</div>
+
+		<!-- Scripts -->
+		{% include scripts-main.html %}
+    {% include tracking.html %}
+
+	</body>
+</html>

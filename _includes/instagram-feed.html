@@ -1,0 +1,159 @@
+<!-- Instagram Feed Include -->
+<div class="instagram-feed-wrapper">
+  <div class="instagram-carousel" id="instagramCarousel">
+    <!-- Placeholder Instagram posts - Replace with actual Instagram integration -->
+    <div class="instagram-post">
+      <div class="instagram-media">
+        <img src="{{ '/assets/images/placeholder-ig-1.jpg' | relative_url }}" alt="Instagram Post">
+        <div class="instagram-overlay">
+          <i class="fab fa-instagram"></i>
+        </div>
+      </div>
+      <div class="instagram-caption">
+        <p>Aerial shot from yesterday's shoot! 🚁✨ #DroneLife #AerialVideography</p>
+        <div class="instagram-meta">
+          <span class="likes"><i class="far fa-heart"></i> 245</span>
+          <span class="comments"><i class="far fa-comment"></i> 12</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="instagram-post">
+      <div class="instagram-media">
+        <img src="{{ '/assets/images/placeholder-ig-2.jpg' | relative_url }}" alt="Instagram Post">
+        <div class="instagram-overlay">
+          <i class="fab fa-instagram"></i>
+        </div>
+      </div>
+      <div class="instagram-caption">
+        <p>Behind the scenes of our latest commercial project 🎬 #BTS #Commercial</p>
+        <div class="instagram-meta">
+          <span class="likes"><i class="far fa-heart"></i> 189</span>
+          <span class="comments"><i class="far fa-comment"></i> 8</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="instagram-post">
+      <div class="instagram-media">
+        <img src="{{ '/assets/images/placeholder-ig-3.jpg' | relative_url }}" alt="Instagram Post">
+        <div class="instagram-overlay">
+          <i class="fab fa-instagram"></i>
+        </div>
+      </div>
+      <div class="instagram-caption">
+        <p>Golden hour magic ✨ Perfect lighting for aerial cinematography 🌅</p>
+        <div class="instagram-meta">
+          <span class="likes"><i class="far fa-heart"></i> 324</span>
+          <span class="comments"><i class="far fa-comment"></i> 15</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="instagram-post">
+      <div class="instagram-media">
+        <img src="{{ '/assets/images/placeholder-ig-4.jpg' | relative_url }}" alt="Instagram Post">
+        <div class="instagram-overlay">
+          <i class="fab fa-instagram"></i>
+        </div>
+      </div>
+      <div class="instagram-caption">
+        <p>Client review day! Always love seeing the final edits come together 🎥</p>
+        <div class="instagram-meta">
+          <span class="likes"><i class="far fa-heart"></i> 156</span>
+          <span class="comments"><i class="far fa-comment"></i> 6</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="instagram-post">
+      <div class="instagram-media">
+        <img src="{{ '/assets/images/placeholder-ig-5.jpg' | relative_url }}" alt="Instagram Post">
+        <div class="instagram-overlay">
+          <i class="fab fa-instagram"></i>
+        </div>
+      </div>
+      <div class="instagram-caption">
+        <p>New drone in the fleet! Can't wait to test it out this weekend 🚁</p>
+        <div class="instagram-meta">
+          <span class="likes"><i class="far fa-heart"></i> 278</span>
+          <span class="comments"><i class="far fa-comment"></i> 23</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="instagram-post">
+      <div class="instagram-media">
+        <img src="{{ '/assets/images/placeholder-ig-6.jpg' | relative_url }}" alt="Instagram Post">
+        <div class="instagram-overlay">
+          <i class="fab fa-instagram"></i>
+        </div>
+      </div>
+      <div class="instagram-caption">
+        <p>Scouting locations for next week's wedding shoot 💒 #WeddingVideography</p>
+        <div class="instagram-meta">
+          <span class="likes"><i class="far fa-heart"></i> 201</span>
+          <span class="comments"><i class="far fa-comment"></i> 9</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Carousel Navigation -->
+  <div class="carousel-nav">
+    <button class="carousel-btn prev" id="prevBtn">
+      <i class="fas fa-chevron-left"></i>
+    </button>
+    <button class="carousel-btn next" id="nextBtn">
+      <i class="fas fa-chevron-right"></i>
+    </button>
+  </div>
+</div>
+
+<!-- Instagram Feed JavaScript -->
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  const carousel = document.getElementById('instagramCarousel');
+  const prevBtn = document.getElementById('prevBtn');
+  const nextBtn = document.getElementById('nextBtn');
+  const posts = document.querySelectorAll('.instagram-post');
+  
+  let currentIndex = 0;
+  const postsPerView = window.innerWidth > 768 ? 3 : 1;
+  const maxIndex = Math.max(0, posts.length - postsPerView);
+  
+  function updateCarousel() {
+    const translateX = currentIndex * (100 / postsPerView);
+    carousel.style.transform = `translateX(-${translateX}%)`;
+    
+    prevBtn.disabled = currentIndex === 0;
+    nextBtn.disabled = currentIndex >= maxIndex;
+  }
+  
+  prevBtn.addEventListener('click', function() {
+    if (currentIndex > 0) {
+      currentIndex--;
+      updateCarousel();
+    }
+  });
+  
+  nextBtn.addEventListener('click', function() {
+    if (currentIndex < maxIndex) {
+      currentIndex++;
+      updateCarousel();
+    }
+  });
+  
+  // Auto-scroll functionality
+  setInterval(function() {
+    if (currentIndex >= maxIndex) {
+      currentIndex = 0;
+    } else {
+      currentIndex++;
+    }
+    updateCarousel();
+  }, 5000);
+  
+  updateCarousel();
+});
+</script>

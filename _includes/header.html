@@ -1,0 +1,54 @@
+<header class="site-header">
+  <nav class="navbar">
+    <div class="nav-container">
+      <a class="navbar-brand" href="{{ '/' | relative_url }}">
+        <img src="{{ '/assets/images/stellerwave-logo.png' | relative_url }}" alt="Stellerwave Studio" class="logo">
+        <span class="brand-text">Stellerwave Studio</span>
+      </a>
+      
+      <button class="navbar-toggle" type="button" aria-label="Toggle navigation">
+        <span class="navbar-toggle-icon"></span>
+        <span class="navbar-toggle-icon"></span>
+        <span class="navbar-toggle-icon"></span>
+      </button>
+      
+      <div class="navbar-menu">
+        <ul class="navbar-nav">
+          <li class="nav-item">
+            <a class="nav-link" href="{{ '/' | relative_url }}">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="{{ '/portfolio/' | relative_url }}">Portfolio</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="{{ '/services/' | relative_url }}">Services</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="{{ '/about/' | relative_url }}">About</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="{{ '/contact/' | relative_url }}">Contact</a>
+          </li>
+        </ul>
+        
+        <div class="social-links">
+          {% if site.social.instagram %}
+            <a href="https://instagram.com/{{ site.social.instagram }}" target="_blank" rel="noopener" aria-label="Instagram">
+              <i class="fab fa-instagram"></i>
+            </a>
+          {% endif %}
+          {% if site.social.youtube %}
+            <a href="https://youtube.com/@{{ site.social.youtube }}" target="_blank" rel="noopener" aria-label="YouTube">
+              <i class="fab fa-youtube"></i>
+            </a>
+          {% endif %}
+          {% if site.social.vimeo %}
+            <a href="https://vimeo.com/{{ site.social.vimeo }}" target="_blank" rel="noopener" aria-label="Vimeo">
+              <i class="fab fa-vimeo-v"></i>
+            </a>
+          {% endif %}
+        </div>
+      </div>
+    </div>
+  </nav>
+</header>

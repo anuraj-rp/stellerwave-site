@@ -1,0 +1,54 @@
+# Site
+title:              Stellerwave Studio
+bio:                'Professional drone videography and aerial cinematography services'
+description:        "Capturing aerial perspectives and cinematic moments that tell your story from above. Professional drone videography services for real estate, events, and commercial projects."
+locale:             en_US
+baseurl: "" # the subpath of your site, e.g. /blog
+url: "" # the base hostname & protocol for your site
+
+# Comments
+disqus_shortname:   stellerwave-studio
+
+# Social
+analytics-id:       "default"
+twitter:            stellerwavestudio
+facebook:           stellerwavestudio
+instagram:          stellerwavestudio
+
+# Contact
+email:              contact@stellerwavestudio.com
+
+# Other
+background_image:   /images/bg.jpg
+# Tip: The color palette and other styles can be configured in /_sass/lib/_vars.scss
+
+# Jekyll
+markdown:           kramdown
+highlighter:        rouge
+
+# WebRick configuration (for local development)
+webrick:
+  headers:
+    'Access-Control-Allow-Origin': '*'
+kramdown:
+  auto_ids:         true
+  footnote_nr:      1
+  entity_output:    as_char
+  toc_levels:       1..6
+  enable_coderay:   false
+mathjax:            true
+sass:
+  sass_dir:         _sass
+  style:            compressed
+
+# Plugins
+plugins:
+  - jekyll-mentions
+  - jekyll-sitemap
+  - jekyll-gist
+
+jekyll-mentions:
+    base_url: https://github.com
+
+# Exclude list
+exclude: [README.md, Gemfile, Gemfile.lock, node_modules, gulpfile.js, package.json, _site, src, vendor, CNAME, LICENSE, Rakefile, old, backup-custom-site]

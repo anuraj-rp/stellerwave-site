@@ -1,0 +1,58 @@
+<footer class="site-footer">
+  <div class="footer-container">
+    <div class="footer-content">
+      <div class="footer-section">
+        <h3>Stellerwave Studio</h3>
+        <p>Professional drone videography and videography services. Capturing aerial perspectives and cinematic moments that tell your story from above.</p>
+      </div>
+      
+      <div class="footer-section">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="{{ '/services/' | relative_url }}">Drone Videography</a></li>
+          <li><a href="{{ '/services/' | relative_url }}">Aerial Photography</a></li>
+          <li><a href="{{ '/services/' | relative_url }}">Cinematic Production</a></li>
+          <li><a href="{{ '/services/' | relative_url }}">Event Coverage</a></li>
+        </ul>
+      </div>
+      
+      <div class="footer-section">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="{{ '/portfolio/' | relative_url }}">Portfolio</a></li>
+          <li><a href="{{ '/about/' | relative_url }}">About</a></li>
+          <li><a href="{{ '/contact/' | relative_url }}">Contact</a></li>
+          <li><a href="{{ '/privacy/' | relative_url }}">Privacy Policy</a></li>
+        </ul>
+      </div>
+      
+      <div class="footer-section">
+        <h4>Connect</h4>
+        <div class="footer-social">
+          {% if site.social.instagram %}
+            <a href="https://instagram.com/{{ site.social.instagram }}" target="_blank" rel="noopener" aria-label="Instagram">
+              <i class="fab fa-instagram"></i>
+            </a>
+          {% endif %}
+          {% if site.social.youtube %}
+            <a href="https://youtube.com/@{{ site.social.youtube }}" target="_blank" rel="noopener" aria-label="YouTube">
+              <i class="fab fa-youtube"></i>
+            </a>
+          {% endif %}
+          {% if site.social.vimeo %}
+            <a href="https://vimeo.com/{{ site.social.vimeo }}" target="_blank" rel="noopener" aria-label="Vimeo">
+              <i class="fab fa-vimeo-v"></i>
+            </a>
+          {% endif %}
+        </div>
+        <p class="footer-contact">
+          <a href="mailto:{{ site.email }}">{{ site.email }}</a>
+        </p>
+      </div>
+    </div>
+    
+    <div class="footer-bottom">
+      <p>&copy; {{ 'now' | date: "%Y" }} Stellerwave Studio. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
