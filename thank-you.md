@@ -2,11 +2,12 @@
 layout: page
 title: "Thank You"
 description: "Thank you for contacting Stellerwave Studio. We'll get back to you soon!"
+permalink: /thank-you/
 ---
 
-# Thank You!
+# Thank You for Your Interest!
 
-Thank you for reaching out to **Stellerwave Studio**. We've received your message and will get back to you within 24 hours.
+Thank you for contacting **Stellerwave Studio**. Your message has been successfully submitted and we'll get back to you within 24 hours.
 
 ## What happens next?
 
@@ -22,6 +23,10 @@ While you wait, check out our latest aerial cinematography work:
 - **Twitter**: [@stellerwavestudio](https://twitter.com/stellerwavestudio)
 - **Facebook**: [Stellerwave Studio](https://facebook.com/stellerwavestudio)  
 - **Instagram**: [@stellerwavestudio](https://instagram.com/stellerwavestudio)
+
+<div style="text-align: center; margin: 2rem 0;">
+    <a href="/" class="button">Return to Home</a>
+</div>
 
 ---
 
