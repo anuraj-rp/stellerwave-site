@@ -123,6 +123,15 @@ sitemap:
     transform: translateY(0);
 }
 
+/* Instagram button responsive text */
+.instagram-button .mobile-text {
+    display: none;
+}
+
+.instagram-button .desktop-text {
+    display: inline;
+}
+
 @media (max-width: 768px) {
     .portfolio-grid {
         grid-template-columns: 1fr;
@@ -131,6 +140,24 @@ sitemap:
     
     .carousel-item {
         flex: 0 0 250px;
+    }
+    
+    /* Show mobile text, hide desktop text */
+    .instagram-button .mobile-text {
+        display: inline;
+    }
+    
+    .instagram-button .desktop-text {
+        display: none;
+    }
+    
+    /* Ensure button doesn't overflow */
+    .instagram-button {
+        max-width: 100%;
+        box-sizing: border-box;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
     }
 }
 </style>
@@ -225,7 +252,10 @@ Discover the artistry and precision behind Stellerwave Studio's aerial cinematog
     </div>
     
     <p style="text-align: center; margin-top: 2rem;">
-        <a href="https://instagram.com/{{site.instagram}}" class="button" target="_blank">Follow @stellerwavestudio on Instagram</a>
+        <a href="https://instagram.com/{{site.instagram}}" class="button instagram-button" target="_blank">
+            <span class="desktop-text">Follow @stellerwavestudio on Instagram</span>
+            <span class="mobile-text">Follow on Instagram</span>
+        </a>
     </p>
 </div>
 

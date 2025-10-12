@@ -20,9 +20,9 @@ Thank you for contacting **Stellerwave Studio**. Your message has been successfu
 
 While you wait, check out our latest aerial cinematography work:
 
-- **Twitter**: [@stellerwavestudio](https://twitter.com/stellerwavestudio)
-- **Facebook**: [Stellerwave Studio](https://facebook.com/stellerwavestudio)  
-- **Instagram**: [@stellerwavestudio](https://instagram.com/stellerwavestudio)
+- **Twitter**: [@stellerwave](https://twitter.com/stellerwave)
+- **Facebook**: [Stellerwave Studio](https://facebook.com/stellerwave)  
+- **Instagram**: [@stellerwave](https://instagram.com/stellerwave)
 
 <div style="text-align: center; margin: 2rem 0;">
     <a href="/" class="button">Return to Home</a>

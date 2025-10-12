@@ -210,7 +210,7 @@ The `_site/` directory contains the built website that can be deployed to any we
 **Stellerwave Studio**
 - Email: contact@stellerwavestudio.com  
 - Phone: (555) 123-4567
-- Social: @stellerwavestudio
+- Social: @stellerwave
 
 ---
 
