@@ -1,5 +1,5 @@
 ---
-layout: page
+layout: portfolio
 title: Portfolio - Stellerwave Studio
 description: Explore our aerial cinematography portfolio showcasing stunning drone videography and photography work for various clients and projects.
 permalink: /portfolio/
@@ -99,6 +99,17 @@ sitemap:
     border-radius: 8px;
     overflow: hidden;
     box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+
+.carousel-item a {
+    display: block;
+    text-decoration: none;
+    color: inherit;
+}
+
+.carousel-item:hover {
+    transform: scale(1.05);
 }
 
 .carousel-item img {
@@ -106,6 +117,7 @@ sitemap:
     height: 280px;
     object-fit: cover;
     display: block;
+    background: #f0f0f0;
 }
 
 .carousel-overlay {
@@ -208,53 +220,50 @@ Discover the artistry and precision behind Stellerwave Studio's aerial cinematog
 <div class="instagram-carousel">
     <h3 style="text-align: center; margin-bottom: 2rem; color: #333;">Follow Our Latest Adventures</h3>
     
-    <div class="carousel-container">
-        <div class="carousel-item">
-            <img src="https://picsum.photos/280/280?random=5" alt="Recent aerial shot" />
-            <div class="carousel-overlay">
-                <p>Golden hour magic over the countryside ✨</p>
-            </div>
-        </div>
-        
-        <div class="carousel-item">
-            <img src="https://picsum.photos/280/280?random=6" alt="Recent aerial shot" />
-            <div class="carousel-overlay">
-                <p>Urban skyline from 400ft above 🏙️</p>
-            </div>
-        </div>
-        
-        <div class="carousel-item">
-            <img src="https://picsum.photos/280/280?random=7" alt="Recent aerial shot" />
-            <div class="carousel-overlay">
-                <p>Sunset wedding ceremony aerial view 💕</p>
-            </div>
-        </div>
-        
-        <div class="carousel-item">
-            <img src="https://picsum.photos/280/280?random=8" alt="Recent aerial shot" />
-            <div class="carousel-overlay">
-                <p>Corporate headquarters aerial tour 🏢</p>
-            </div>
-        </div>
-        
-        <div class="carousel-item">
-            <img src="https://picsum.photos/280/280?random=9" alt="Recent aerial shot" />
-            <div class="carousel-overlay">
-                <p>Coastal property showcase 🌊</p>
-            </div>
-        </div>
-        
-        <div class="carousel-item">
-            <img src="https://picsum.photos/280/280?random=10" alt="Recent aerial shot" />
-            <div class="carousel-overlay">
-                <p>Behind the scenes: drone setup 🚁</p>
-            </div>
-        </div>
+    <!-- Juicer.io Instagram Feed -->
+    <!-- 
+    To set up Juicer.io:
+    1. Go to https://www.juicer.io and sign up for a free account
+    2. Create a new feed
+    3. Add your Instagram account as a source (@{{site.instagram}})
+    4. Configure your feed settings (show latest 3 posts, layout, etc.)
+    5. Go to "Embed" section and copy the embed code
+    6. Replace the placeholder below with your Juicer.io embed code
+    
+    Free plan includes:
+    - 1 source (perfect for single Instagram account)
+    - Unlimited website embeds
+    - Custom CSS support
+    - Manual moderation
+    -->
+    <div class="juicer-feed-container" style="text-align: center; padding: 2rem 0; min-height: 400px;">
+        <!-- Juicer.io Instagram Feed -->
+        <ul class="juicer-feed" data-feed-id="stellerwave" data-origin="embed-code"></ul>
+        <script type="text/javascript" src="https://www.juicer.io/embed/stellerwave/embed-code.js" async defer></script>
     </div>
+    
+    <style>
+    /* Ensure Juicer feed displays properly */
+    .juicer-feed-container .juicer-feed {
+        max-width: 100%;
+        margin: 0 auto;
+    }
+    
+    .juicer-feed-container .juicer-feed li {
+        list-style: none;
+    }
+    
+    /* Responsive styling for Juicer feed */
+    @media (max-width: 768px) {
+        .juicer-feed-container .juicer-feed {
+            width: 100%;
+        }
+    }
+    </style>
     
     <p style="text-align: center; margin-top: 2rem;">
         <a href="https://instagram.com/{{site.instagram}}" class="button instagram-button" target="_blank">
-            <span class="desktop-text">Follow @stellerwave on Instagram</span>
+            <span class="desktop-text">Follow @{{site.instagram}} on Instagram</span>
             <span class="mobile-text">Follow on Instagram</span>
         </a>
     </p>
